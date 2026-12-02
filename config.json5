@@ -22,6 +22,10 @@
   // pull requests of their own, which would split an ecosystem's updates.
   ignorePresets: ['group:monorepos', 'group:recommended'],
 
+  // Pull requests and their checks are where updates get reviewed, so
+  // Renovate keeps no Dependency Dashboard issue.
+  dependencyDashboard: false,
+
   // Grouping keeps the number of pull requests small, so they aren't
   // rate-limited.
   prHourlyLimit: 0,
