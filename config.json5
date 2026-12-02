@@ -17,14 +17,15 @@
     'helpers:pinGitHubActionDigests',
     ':semanticCommits',
     ':semanticCommitTypeAll(chore)',
+    // Updates are reviewed on their pull requests, so Renovate keeps no
+    // Dependency Dashboard issue. This has to be a preset after
+    // config:recommended: extends is resolved with each repository's
+    // config, so a plain setting here loses to config:recommended's.
+    ':disableDependencyDashboard',
   ],
   // config:recommended groups monorepos and some well-known packages into
   // pull requests of their own, which would split an ecosystem's updates.
   ignorePresets: ['group:monorepos', 'group:recommended'],
-
-  // Pull requests and their checks are where updates get reviewed, so
-  // Renovate keeps no Dependency Dashboard issue.
-  dependencyDashboard: false,
 
   // Grouping keeps the number of pull requests small, so they aren't
   // rate-limited.
