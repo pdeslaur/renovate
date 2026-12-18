@@ -38,6 +38,7 @@ jobs:
           - pdeslaur/caddy-pocketid
           - pdeslaur/hangar
           - pdeslaur/fbo
+          - pdeslaur/hl-sample-module
     concurrency:
       group: renovate-${{ matrix.repository }}
     steps:
