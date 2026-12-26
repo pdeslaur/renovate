@@ -40,6 +40,7 @@ jobs:
           - pdeslaur/fbo
           - pdeslaur/hl-sample-module
           - pdeslaur/hl-agents
+          - pdeslaur/hl
     concurrency:
       group: renovate-${{ matrix.repository }}
     steps:
